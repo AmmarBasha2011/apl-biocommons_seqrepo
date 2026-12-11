@@ -1,0 +1,20 @@
+{
+  "name": "biocommons_seqrepo",
+  "package": "biocommons.seqrepo",
+  "version": "1.0.0",
+  "title": "مكتبة biocommons_seqrepo للغة APL",
+  "description": "مكتبة biocommons للغة APL. كلمات عربية للغة APL تلف حزمة biocommons.",
+  "entry": "biocommons_seqrepo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "biocommons.seqrepo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "biocommons_seqrepo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-biocommons_seqrepo"
+}
